@@ -1,0 +1,17 @@
+[package]
+name = "entropy-scanner"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+description = "A command-line tool for visualizing file entropy in real-time"
+homepage = "https://github.com/yourusername/entropy-scanner"
+repository = "https://github.com/yourusername/entropy-scanner"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+# Add any dependencies here. For now, there are no external crates required.
+
+[dev-dependencies]
+# Dependencies for running tests
+difference = "2.0"   # For comparing strings in tests
